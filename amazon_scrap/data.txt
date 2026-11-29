@@ -1,0 +1,20 @@
+with python,
+read file Amazon.html and parse it with Beautifulsoup
+
+find all
+div class="puis-card-container puis-overflow-hidden s-card-container aok-relative desktop-list-view puis-include-content-margin puis puis-v3ivors6dbaria20gg8f8328qt1 s-latency-cf-section puis-card-border" data-cy="asin-faceout-container"
+for all the divs 
+
+try find 
+h2 aria-label="Sponsored Ad - Apple 2026 MacBook Air 13″ Laptop with M5 chip: AI and Apple Intelligence, 34.46 cm (13.6″) Liquid Retina Display, 16GB Unified Memory, 1TB SSD Storage, 12MP Center Stage Camera, Touch ID; Silver" class="a-size-medium a-spacing-none a-color-base a-text-normal" and stote it to product_name 
+except Product_name = " "
+
+tru find
+span class="a-price-whole" and store it to product_price
+except product_price = " "
+
+try find 
+span aria-hidden="true" class="a-size-small a-color-base" and store it to review
+except review = " "
+
+open an csv file and write product_name, product_price and reviews
