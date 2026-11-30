@@ -161,8 +161,8 @@ Search keywords used: `airpods`, `bedsheets`, `crocs`.
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Ishasavani1402/<your-repo-name>.git
-cd "<your-repo-name>/e-com scrapping"
+git clone https://github.com/Ishasavani1402/webscraping.git
+cd "webscraping/e-com scrapping"
 ```
 
 **2. Install requirements** (Python 3.10+)
@@ -182,7 +182,7 @@ Enter a keyword (for example `crocs`) and the number of pages when asked. A Chro
 - If asked for the data location, point it to your `e_com_products.csv` (Home → Transform data → Data source settings).
 - Click **Refresh**.
 
-## Known Limitations
+## ⚠ Known Limitations
 
 - **Meesho has no brand on its listing pages.** Brand is guessed from the title, so Meesho brand values are not reliable. Some generic words (such as "Bluetooth") can appear as a brand.
 - **About 31% of Flipkart products** and 14% of Amazon products have `Unknown` brand.
@@ -193,14 +193,6 @@ Enter a keyword (for example `crocs`) and the number of pages when asked. A Chro
 - Amazon may show a captcha when scraping too fast. Keep page counts small.
 - This project is for **learning and portfolio use**. Check each site's terms of service before scraping at scale.
 
-## Future Improvements
-
-- Fix sponsored-ad detection.
-- Better brand detection for Meesho and Flipkart.
-- Price tracking over time (run daily, chart price changes).
-- Load data into MySQL and connect Power BI to the database.
-- Set price ranges per category instead of fixed limits.
-- Add more websites (Myntra, Ajio).
 
 ## Author
 
